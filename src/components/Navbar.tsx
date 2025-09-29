@@ -146,8 +146,7 @@ const Navbar = () => {
               </motion.a>
             </div>
 
-            {/* Language Switcher */}
-            <LanguageSwitcher />
+  
           </nav>
 
           {/* Mobile Menu Button */}

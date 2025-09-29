@@ -30,11 +30,28 @@ const Projects = ({ setSection }: ProjectsProps) => {
   const projects = [
     {
       id: 1,
-      title: 'FANZIUM Sponsorship Platform',
-      description: 'Web application for managing sports sponsorships with advanced analytics and real-time features.',
+      title: 'Sponsorship Platform',
+      description: 'SponsoBoost is an innovative platform designed to simplify and optimize sponsorship management for sports clubs and their partners.',
       longDescription: 'Led the development of a comprehensive sponsorship management platform using .NET Core and Angular. Implemented DevOps practices with Docker/Kubernetes deployment on Google Cloud, and integrated AI tools for development optimization.',
       tags: ['Angular', '.NET Core', 'PostgreSQL', 'Docker', 'Kubernetes', 'Google Cloud'],
-      image: 'https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg',
+      image: 'https://assets.technologyadvice.com/uploads/2023/04/AdobeStock-270236770-scaled.jpeg',
+      github: 'https://github.com',
+      demo: 'https://example.com',
+      icon: Layers,
+      color: '#6366f1',
+      stats: {
+        users: '1K+',
+        deployments: '100+',
+        uptime: '99.9%'
+      }
+    },
+    {
+      id: 4,
+      title: 'FANZIUM social media app for football fans Platform',
+      description: 'Fanzium is a social media app for football fans, combining live scores, match updates, predictions, and fan communities where users can share content, interact, and win rewards.',
+      longDescription: 'Built an end-to-end sports platform featuring a Flutter mobile app and a .NET Core backend. Implemented real-time match updates with WebSockets, dynamic UI components, and push notifications. Integrated e-commerce capabilities to enable seamless ticketing and merchandise sales for sports events',
+      tags: ['Angular', '.NET Core', 'PostgreSQL', 'Docker', 'Kubernetes', 'Google Cloud'],
+      image: 'https://scontent.frak2-1.fna.fbcdn.net/v/t39.30808-6/463418860_447399645125265_6319655244058946538_n.png?_nc_cat=103&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeGqg2-shLsiy82bw8PNZscHUyZfn65OQflTJl-frk5B-ZjCqOsZ753cosIHJ06GPDpLIRwnckrSdwXjexgHoeoB&_nc_ohc=JDHbjfLhGeAQ7kNvwFEUT3l&_nc_oc=AdnjHEQXZ-RSwMus-wQxH43SBl2xpyH-NAlUqpRPAxG5etTX91XjU-S4rcV4FcHtWt4&_nc_zt=23&_nc_ht=scontent.frak2-1.fna&_nc_gid=UzMePq-Dkyb76Ol72Ac8iw&oh=00_AfZdGBWsuaAs8Y7ZgF-TRh0XbFcdcM1KwH_H3VKU28EnqQ&oe=68E0232B',
       github: 'https://github.com',
       demo: 'https://example.com',
       icon: Layers,
@@ -48,10 +65,10 @@ const Projects = ({ setSection }: ProjectsProps) => {
     {
       id: 2,
       title: 'FAN4ALL Sports Platform',
-      description: 'Sports-focused web and mobile platform with real-time match updates and e-commerce capabilities.',
+      description: "Fan4All is a sports-fan platform and app that gives fans news, live updates, and exclusive experiences with clubs and players",
       longDescription: 'Developed a comprehensive sports platform with Flutter mobile app and .NET Core backend. Implemented real-time match updates using WebSockets, dynamic widgets, and push notifications. Integrated e-commerce functionality for sports event tickets.',
       tags: ['Flutter', '.NET Core', 'WebSockets', 'PostgreSQL', 'MVP Architecture'],
-      image: 'https://images.pexels.com/photos/3755440/pexels-photo-3755440.jpeg',
+      image: 'https://www.losc.fr/sites/default/files/inline-images/16_me_coupe_de_france_losc_vs_pau_dsc06203.jpg',
       github: 'https://github.com',
       demo: 'https://example.com',
       icon: Globe,
@@ -62,13 +79,14 @@ const Projects = ({ setSection }: ProjectsProps) => {
         transactions: '5K+'
       }
     },
+    
     {
       id: 3,
       title: 'MRE Professional Network',
       description: 'Web platform connecting Moroccan professionals abroad with institutional framework restructuring.',
       longDescription: 'Built a sophisticated web application using Angular and .NET Core for connecting Moroccan professionals worldwide. Implemented automated LinkedIn campaign creation and data scraping for enriching the professional database.',
       tags: ['Angular', '.NET Core', 'Python', 'PostgreSQL', 'LinkedIn API'],
-      image: 'https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg',
+      image: 'https://www.supmaroc.com/wp-content/uploads/2020/04/logo-maroc.jpg.webp',
       github: 'https://github.com',
       demo: 'https://example.com',
       icon: Database,

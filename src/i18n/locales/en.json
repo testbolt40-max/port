@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Full Stack Developer",
+    "subtitle": ".NET C# • Angular • Flutter",
+    "description": {
+      "lead": "Lead Developer at FANZIUM with 4+ years of experience in building scalable web and mobile applications. Specializing in .NET, Angular, and Flutter development with expertise in Docker & Kubernetes.",
+      "sub": "Currently leading development teams and architecting robust solutions for sponsorship management platforms. Passionate about DevOps practices and mentoring developers."
+    },
+    "cta": {
+      "projects": "View My Projects",
+      "github": "GitHub Profile",
+      "explore": "Explore My Work"
+    },
+    "techStack": "Tech Stack"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Transforming ideas into impactful solutions through innovative technology",
+    "viewSkills": "View my skills",
+    "stats": {
+      "users": "Users",
+      "deployments": "Deployments",
+      "uptime": "Uptime",
+      "matches": "Matches",
+      "transactions": "Transactions",
+      "professionals": "Professionals",
+      "countries": "Countries",
+      "connections": "Connections"
+    }
+  },
+  "skills": {
+    "title": "Technical Expertise",
+    "subtitle": "Transforming ideas into reality through code and creativity",
+    "proficiency": "Proficiency",
+    "category": "Category",
+    "keyTech": "Key Technologies",
+    "learnMore": "Learn more about me"
+  },
+  "about": {
+    "title": "Professional Journey",
+    "subtitle": "Full Stack Developer specializing in .NET, Angular, and Flutter development",
+    "story": {
+      "p1": "With over 4 years of experience in web and mobile application development, I specialize in creating performant, robust, and scalable solutions. My expertise spans across the full development stack, with a focus on .NET C#, Angular, and Flutter technologies.",
+      "p2": "Currently serving as Lead Developer at FANZIUM, I manage a development team working on a sponsorship management web application. My role encompasses architecture design, implementing DevOps best practices with Docker/Kubernetes, and mentoring developers.",
+      "p3": "Throughout my career, I've led various significant projects, including a sports platform with real-time features at FAN4ALL and a professional networking platform at Is Technologies. I'm particularly passionate about leveraging modern tools like AI (ChatGPT, GitHub Copilot) to enhance development efficiency and code quality."
+    },
+    "competencies": {
+      "title": "Core Competencies",
+      "list": [
+        "Full-stack development with .NET Core and Angular",
+        "Mobile development using Flutter",
+        "DevOps practices with Docker and Kubernetes",
+        "Database design and optimization (PostgreSQL)",
+        "Team leadership and technical mentoring",
+        "API design and implementation"
+      ]
+    },
+    "getInTouch": "Get in touch"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind or just want to say hello? I'd love to hear from you!",
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location"
+    },
+    "social": {
+      "title": "Follow Me",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter"
+    },
+    "form": {
+      "title": "Send Me a Message",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": {
+        "title": "Message Sent!",
+        "text": "Thank you for reaching out. I'll get back to you as soon as possible.",
+        "button": "Send Another Message"
+      }
+    },
+    "backHome": "Back to home"
+  }
+}

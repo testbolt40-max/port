@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "projects": "Projekte",
+    "skills": "Fähigkeiten",
+    "about": "Über mich",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Full-Stack-Entwickler",
+    "subtitle": ".NET C# • Angular • Flutter",
+    "description": {
+      "lead": "Lead-Entwickler bei FANZIUM mit über 4 Jahren Erfahrung in der Entwicklung skalierbarer Web- und Mobile-Anwendungen. Spezialisiert auf .NET, Angular und Flutter-Entwicklung mit Expertise in Docker & Kubernetes.",
+      "sub": "Aktuell leite ich Entwicklungsteams und entwerfe robuste Lösungen für Sponsoring-Management-Plattformen. Leidenschaftlich engagiert in DevOps-Praktiken und Entwickler-Mentoring."
+    },
+    "cta": {
+      "projects": "Projekte ansehen",
+      "github": "GitHub-Profil",
+      "explore": "Arbeit erkunden"
+    },
+    "techStack": "Tech-Stack"
+  },
+  "projects": {
+    "title": "Ausgewählte Projekte",
+    "subtitle": "Ideen durch innovative Technologie in wirkungsvolle Lösungen umwandeln",
+    "viewSkills": "Meine Fähigkeiten ansehen",
+    "stats": {
+      "users": "Benutzer",
+      "deployments": "Deployments",
+      "uptime": "Verfügbarkeit",
+      "matches": "Spiele",
+      "transactions": "Transaktionen",
+      "professionals": "Fachleute",
+      "countries": "Länder",
+      "connections": "Verbindungen"
+    }
+  },
+  "skills": {
+    "title": "Technische Expertise",
+    "subtitle": "Ideen durch Code und Kreativität in Realität umsetzen",
+    "proficiency": "Kenntnisstand",
+    "category": "Kategorie",
+    "keyTech": "Schlüsseltechnologien",
+    "learnMore": "Mehr über mich erfahren"
+  },
+  "about": {
+    "title": "Beruflicher Werdegang",
+    "subtitle": "Full-Stack-Entwickler spezialisiert auf .NET, Angular und Flutter",
+    "story": {
+      "p1": "Mit über 4 Jahren Erfahrung in der Web- und Mobile-Entwicklung bin ich auf die Erstellung leistungsfähiger, robuster und skalierbarer Lösungen spezialisiert. Meine Expertise umfasst den gesamten Entwicklungs-Stack, mit Fokus auf .NET C#, Angular und Flutter-Technologien.",
+      "p2": "Derzeit als Lead-Entwickler bei FANZIUM tätig, leite ich ein Entwicklungsteam, das an einer Sponsoring-Management-Webanwendung arbeitet. Meine Rolle umfasst Architekturdesign, Implementierung von DevOps-Best-Practices mit Docker/Kubernetes und Entwickler-Mentoring.",
+      "p3": "Im Laufe meiner Karriere habe ich verschiedene bedeutende Projekte geleitet, darunter eine Sportplattform mit Echtzeit-Funktionen bei FAN4ALL und eine professionelle Netzwerkplattform bei Is Technologies. Besonders begeistert bin ich von der Nutzung moderner Tools wie KI (ChatGPT, GitHub Copilot) zur Steigerung der Entwicklungseffizienz und Codequalität."
+    },
+    "competencies": {
+      "title": "Kernkompetenzen",
+      "list": [
+        "Full-Stack-Entwicklung mit .NET Core und Angular",
+        "Mobile Entwicklung mit Flutter",
+        "DevOps-Praktiken mit Docker und Kubernetes",
+        "Datenbankdesign und -optimierung (PostgreSQL)",
+        "Teamleitung und technisches Mentoring",
+        "API-Design und -Implementierung"
+      ]
+    },
+    "getInTouch": "Kontakt aufnehmen"
+  },
+  "contact": {
+    "title": "Kontakt aufnehmen",
+    "subtitle": "Haben Sie ein Projekt im Sinn oder möchten Sie einfach Hallo sagen? Ich würde mich freuen, von Ihnen zu hören!",
+    "info": {
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "location": "Standort"
+    },
+    "social": {
+      "title": "Folgen Sie mir",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter"
+    },
+    "form": {
+      "title": "Nachricht senden",
+      "name": "Name",
+      "email": "E-Mail",
+      "message": "Nachricht",
+      "send": "Nachricht senden",
+      "sending": "Wird gesendet...",
+      "success": {
+        "title": "Nachricht gesendet!",
+        "text": "Vielen Dank für Ihre Kontaktaufnahme. Ich werde mich so bald wie möglich bei Ihnen melden.",
+        "button": "Weitere Nachricht senden"
+      }
+    },
+    "backHome": "Zurück zur Startseite"
+  }
+}

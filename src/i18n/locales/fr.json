@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "projects": "Projets",
+    "skills": "Compétences",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Développeur Full Stack",
+    "subtitle": ".NET C# • Angular • Flutter",
+    "description": {
+      "lead": "Développeur principal chez FANZIUM avec plus de 4 ans d'expérience dans le développement d'applications web et mobiles évolutives. Spécialisé dans le développement .NET, Angular et Flutter avec expertise en Docker & Kubernetes.",
+      "sub": "Actuellement à la tête d'équipes de développement et architecte de solutions robustes pour les plateformes de gestion de sponsoring. Passionné par les pratiques DevOps et le mentorat des développeurs."
+    },
+    "cta": {
+      "projects": "Voir mes projets",
+      "github": "Profil GitHub",
+      "explore": "Explorer mon travail"
+    },
+    "techStack": "Stack Technique"
+  },
+  "projects": {
+    "title": "Projets Phares",
+    "subtitle": "Transformer les idées en solutions impactantes grâce à la technologie innovante",
+    "viewSkills": "Voir mes compétences",
+    "stats": {
+      "users": "Utilisateurs",
+      "deployments": "Déploiements",
+      "uptime": "Disponibilité",
+      "matches": "Matchs",
+      "transactions": "Transactions",
+      "professionals": "Professionnels",
+      "countries": "Pays",
+      "connections": "Connexions"
+    }
+  },
+  "skills": {
+    "title": "Expertise Technique",
+    "subtitle": "Transformer les idées en réalité par le code et la créativité",
+    "proficiency": "Maîtrise",
+    "category": "Catégorie",
+    "keyTech": "Technologies Clés",
+    "learnMore": "En savoir plus sur moi"
+  },
+  "about": {
+    "title": "Parcours Professionnel",
+    "subtitle": "Développeur Full Stack spécialisé en .NET, Angular et Flutter",
+    "story": {
+      "p1": "Avec plus de 4 ans d'expérience dans le développement d'applications web et mobiles, je suis spécialisé dans la création de solutions performantes, robustes et évolutives. Mon expertise couvre l'ensemble de la stack de développement, avec un focus sur les technologies .NET C#, Angular et Flutter.",
+      "p2": "Actuellement Lead Developer chez FANZIUM, je gère une équipe de développement travaillant sur une application web de gestion de sponsoring. Mon rôle comprend la conception d'architecture, l'implémentation des meilleures pratiques DevOps avec Docker/Kubernetes, et le mentorat des développeurs.",
+      "p3": "Tout au long de ma carrière, j'ai dirigé divers projets significatifs, notamment une plateforme sportive avec des fonctionnalités en temps réel chez FAN4ALL et une plateforme de réseautage professionnel chez Is Technologies. Je suis particulièrement passionné par l'utilisation d'outils modernes comme l'IA (ChatGPT, GitHub Copilot) pour améliorer l'efficacité du développement et la qualité du code."
+    },
+    "competencies": {
+      "title": "Compétences Principales",
+      "list": [
+        "Développement full-stack avec .NET Core et Angular",
+        "Développement mobile avec Flutter",
+        "Pratiques DevOps avec Docker et Kubernetes",
+        "Conception et optimisation de bases de données (PostgreSQL)",
+        "Leadership d'équipe et mentorat technique",
+        "Conception et implémentation d'API"
+      ]
+    },
+    "getInTouch": "Me contacter"
+  },
+  "contact": {
+    "title": "Me Contacter",
+    "subtitle": "Vous avez un projet en tête ou vous voulez simplement dire bonjour ? J'aimerais vous entendre !",
+    "info": {
+      "email": "Email",
+      "phone": "Téléphone",
+      "location": "Localisation"
+    },
+    "social": {
+      "title": "Me Suivre",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter"
+    },
+    "form": {
+      "title": "M'envoyer un Message",
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "send": "Envoyer le Message",
+      "sending": "Envoi en cours...",
+      "success": {
+        "title": "Message Envoyé !",
+        "text": "Merci de m'avoir contacté. Je vous répondrai dès que possible.",
+        "button": "Envoyer un autre message"
+      }
+    },
+    "backHome": "Retour à l'accueil"
+  }
+}
